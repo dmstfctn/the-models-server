@@ -102,7 +102,7 @@ import img_btn_tomati_hu from './images/hu/button-tomati.png';                  
 import img_btn_egg_hu from './images/hu/button-egg.png';                        //  dobj egy tojást
 
 export let LANG = 'en';
-export const OTHER_LANG = 'hu';
+export const OTHER_LANG = 'es';
 
 export const setLang = ( lang = 'en' ) => {
     if( lang in texts[T.DEFAULT] ){
