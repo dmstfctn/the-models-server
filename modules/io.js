@@ -14,8 +14,8 @@ const io = new Server(server, {
       "http://themodels.org",
       "https://themodels.org",
       "https://unrivaled-daifuku-c3c7f0.netlify.app",
-	  "http://themodels.dmstfctn.org",
-	  "https://themodels.dmstfctn.org"
+	  "http://themodels.dmstfctn.net",
+	  "https://themodels.dmstfctn.net"
     ]
   }
 });
